@@ -178,3 +178,4 @@ cython_debug/
 
 # PDF build artifacts
 *.pdf
+scratch/

@@ -1,0 +1,16 @@
+# Watches: "when X becomes true, revisit Y" — read by scripts/book_drift.py.
+#
+#   check    shell command run from the repo root. exit 0 = fired (report HIGH),
+#            exit 1 = not yet, anything else = can't evaluate here (INFO)
+#   revisit  where in the book to look once it fires
+#   kind     mechanical | prose | output  (who acts: Claude, or Patrick)
+#
+# Remove a watch once its revisit is done.
+
+[[watch]]
+id = "iouis-lookup"
+added = "2026-03-24"
+when = "Iouis (→ Iuppiter) is in the la-latincy-lookups lemma table (local repo; confirm it is released)"
+check = "grep -q '\"Iouis\"' ../la-latincy-lookups/la_latincy_lookups/data/la_lemma_lookup.json"
+revisit = "lemmatization.ipynb cell 20 (example uses Ioue as a workaround)"
+kind = "output"
