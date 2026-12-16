@@ -350,6 +350,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
+<div class="last-updated text-muted small">
+<p>Last updated 2026-06-22</p>
+</div>
 <section id="noun-chunking-with-latincy" class="level2" data-number="12.1">
 <h2 data-number="12.1" class="anchored" data-anchor-id="noun-chunking-with-latincy"><span class="header-section-number">12.1</span> Noun Chunking with LatinCy</h2>
 <p>Noun chunking is the task of identifying a noun and the words directly related to it. More specifically, with respect to the LatinCy pipeline, it is using annotations of the POS-tagger (<code>tagger</code>) and the dependency parser (<code>parser</code>) to identify all children of a token tagged as NOUN. Unlike the NLP tasks in the preceding sections, this task cannot be associated directly with a pipeline component; rather it is a special <code>Span</code> case defined in the spaCy language model itself under <a href="https://github.com/explosion/spaCy/blob/master/spacy/lang/la/syntax_iterators.py"><code>syntax iterators</code></a>.</p>
