@@ -44,3 +44,6 @@ format:
 
 resources:
   - assets/
+
+filters:
+  - scripts/last_updated.lua
